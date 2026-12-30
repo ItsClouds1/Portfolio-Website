@@ -32,3 +32,13 @@
 
 - Replaced the starter README with the project's requirements, setup steps, and branch rules.
 - Pinned the exact Node.js version in `.nvmrc` so every device runs the same one.
+
+### Next Steps
+
+- Build v0.1, the plain home page.
+- Replace the starter page title in v0.1. The starter icon will be replaced once a design is ready.
+- Prepare each additional development device before working on it:
+  - Install Git, the Node.js version in `.nvmrc`, and the GitHub CLI.
+  - Set the Git name and email, run `gh auth login`, then run `gh auth setup-git`.
+  - On a shared external drive, add the project folder to Git's `safe.directory` list, since Git sees the folder as owned by another user.
+  - In a fresh clone, add personal exclusions to `.git/info/exclude`.

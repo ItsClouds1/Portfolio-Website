@@ -22,3 +22,13 @@
 ### Worklog
 
 - Added this file to record each version's work and the reasoning behind it, updated with every commit.
+
+### Repository and branches
+
+- Created a public GitHub repository and pushed the initial setup to `main`.
+- Split work across two branches: `main` for reviewed versions and `dev` for development. This keeps `main` stable and makes each version easy to find.
+
+### README and Node version file
+
+- Replaced the starter README with the project's requirements, setup steps, and branch rules.
+- Pinned the exact Node.js version in `.nvmrc` so every device runs the same one.

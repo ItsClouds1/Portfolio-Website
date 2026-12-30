@@ -18,6 +18,8 @@ npm run dev
 
 Then open http://localhost:4321.
 
+The Astro dev toolbar is turned off in `astro.config.mjs`. To use it, set `devToolbar.enabled` to `true`.
+
 ## Branches
 
 - `main` holds reviewed versions only. Each version is tagged, for example `v0.0`.

@@ -42,3 +42,10 @@
   - Set the Git name and email, run `gh auth login`, then run `gh auth setup-git`.
   - On a shared external drive, add the project folder to Git's `safe.directory` list, since Git sees the folder as owned by another user.
   - In a fresh clone, add personal exclusions to `.git/info/exclude`.
+
+## v0.1 - Home Page
+
+### Development toolbar
+
+- Turned off the Astro development toolbar in `astro.config.mjs` so the local site matches what visitors see. It was never part of the production build.
+- Kept the default address, http://localhost:4321, as the only one the project uses.

@@ -92,3 +92,9 @@
 - Added the section with placeholder text that says the introduction is still to come.
 - Gave it the ID `about-me` so it can be linked to directly. The space above it is a margin rather than padding, so the link lands on the heading itself.
 - Limited the text width to about 65 characters per line, which keeps it readable on wide screens.
+
+### Skills data
+
+- Stored the skills in `src/data/skills.yaml`, separate from the page, so the list can be updated without touching any markup.
+- Loaded the file through an Astro content collection with a schema. A missing title or a wrongly shaped section now stops the build with a clear message instead of showing up as a broken page.
+- Gave each section an order number, because Astro does not guarantee the order of collection entries.

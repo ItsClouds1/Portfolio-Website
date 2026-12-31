@@ -86,3 +86,9 @@
 
 - Added labeled placeholder boxes for the main image and the avatar, so their size and position can be judged before the real images exist.
 - Gave the image a fluid height and the avatar a fluid square size, so both scale with the screen without extra breakpoints.
+
+### About Me section
+
+- Added the section with placeholder text that says the introduction is still to come.
+- Gave it the ID `about-me` so it can be linked to directly. The space above it is a margin rather than padding, so the link lands on the heading itself.
+- Limited the text width to about 65 characters per line, which keeps it readable on wide screens.

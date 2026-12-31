@@ -38,7 +38,7 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
     gap: var(--space-lg);
     margin-block: var(--space-section-gap);
 
-    /* Smallest widths before a section or box moves to the next row */
+    /* Smallest widths before a section or category moves to the next row */
     --width-skill-section-min: 24rem;
     --width-skill-category-min: 12rem;
   }
@@ -56,6 +56,8 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
     flex-direction: column;
     gap: var(--space-md);
     min-width: 0;
+    padding: var(--space-md);
+    border: var(--border-default);
   }
 
   .categories {
@@ -70,9 +72,7 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
   .category {
     display: flex;
     flex-direction: column;
-    gap: var(--space-sm);
+    gap: var(--space-xs);
     min-width: 0;
-    padding: var(--space-md);
-    border: var(--border-default);
   }
 </style>

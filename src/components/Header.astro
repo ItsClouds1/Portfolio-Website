@@ -51,10 +51,16 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
   }
 
   nav {
+    /* Reserved width for each scroll button */
+    --width-nav-side: 2.5rem;
+
     display: grid;
+    grid-template-columns: var(--width-nav-side) minmax(0, 1fr) var(--width-nav-side);
+    gap: var(--space-2xs);
+    max-width: var(--width-content-max);
+    margin-inline: auto;
+    padding: var(--space-2xs);
     background-color: var(--color-box-depth-2);
-    /* Equal side columns keep the tabs centered */
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   }
 
   .side-box {
@@ -63,15 +69,22 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 
   .tabs {
     display: flex;
+    gap: var(--space-2xs);
     list-style: none;
+
+    li {
+      flex: 1;
+    }
 
     a {
       display: block;
-      padding: var(--space-xs) var(--space-md);
+      padding: var(--space-xs);
+      background-color: var(--color-box-depth-3);
+      text-align: center;
       text-decoration: none;
 
       &:hover {
-        text-decoration: underline;
+        background-color: var(--color-highlight);
       }
 
       &[aria-current='page'] {
@@ -82,14 +95,14 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
   }
 
   @media (min-width: 48rem) {
-    .tabs a {
-      padding-inline: var(--space-lg);
+    nav {
+      --width-nav-side: 4rem;
     }
   }
 
   @media (min-width: 64rem) {
-    .tabs a {
-      padding-inline: var(--space-xl);
+    nav {
+      --width-nav-side: 6rem;
     }
   }
 </style>

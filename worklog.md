@@ -80,7 +80,7 @@
 ### Footer area
 
 - Added GitHub and LinkedIn links that open in a new tab with `rel="noopener noreferrer"`, so the opened site gets no access to this one.
-- Styled the links as plain text, since they lead to other sites and are not page controls like the navigation tabs.
+- Styled the links as plain text, since they lead to other sites and are not page controls like the navigation tabs. They underline on hover to show they can be clicked.
 - Centered the links with the copyright line below them. The same layout works at every width, so the footer needs no breakpoints.
 
 ### Home and projects pages
@@ -125,3 +125,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Section gaps:** white gaps between the page sections were tried and removed, because they broke the page into separate pieces.
 - **Footer:** the links and copyright were centered, and the links changed from boxes to plain text.
 - **Skills layout:** the sections first wrapped side by side on wide screens. Two dense groups next to each other were hard to scan, so they are now stacked and use the full width.
+- **Current tab:** it is now only bold, not bold and underlined. One signal is enough, and underlines are left for links.

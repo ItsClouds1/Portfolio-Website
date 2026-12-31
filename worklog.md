@@ -86,7 +86,7 @@
 
 - Added labeled placeholder boxes for the main image and the avatar, so their size and position can be judged before the real images exist.
 - Gave the image a fluid height and the avatar a fluid square size, so both scale with the screen without extra breakpoints.
-- Shortened the avatar label and enlarged it, so it reads clearly at every size.
+- Doubled the avatar box so it is the focus of the section, and raised the image height so the box still has space around it.
 
 ### About Me section
 

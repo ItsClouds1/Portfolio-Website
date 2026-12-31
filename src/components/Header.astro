@@ -1,0 +1,95 @@
+---
+const tabs = [
+  { name: 'Home', path: '/' },
+  { name: 'Projects', path: '/projects' },
+];
+
+// Built pages end in a slash, so remove it before comparing
+const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+---
+
+<header>
+  <div class="top-row">
+    <div class="content-width">
+      <a class="site-name" href="/">CRII</a>
+    </div>
+  </div>
+
+  <nav aria-label="Main">
+    <!-- The side boxes are reserved for scroll buttons -->
+    <div class="side-box"></div>
+    <ul class="tabs" role="list">
+      {
+        tabs.map(({ name, path }) => (
+          <li>
+            <a href={path} aria-current={path === currentPath ? 'page' : undefined}>
+              {name}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <div class="side-box"></div>
+  </nav>
+</header>
+
+<style>
+  header {
+    border-bottom: var(--border-default);
+  }
+
+  .top-row {
+    padding-block: var(--space-md);
+    border-bottom: var(--border-default);
+  }
+
+  .site-name {
+    font-size: var(--font-size-heading-1);
+    font-weight: bold;
+    line-height: var(--font-line-height-heading);
+    text-decoration: none;
+  }
+
+  nav {
+    display: grid;
+    /* Equal side columns keep the tabs centered */
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+
+  .side-box {
+    background-color: var(--color-placeholder-box);
+  }
+
+  .tabs {
+    display: flex;
+    border-inline: var(--border-default);
+    list-style: none;
+
+    a {
+      display: block;
+      padding: var(--space-xs) var(--space-md);
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+
+      &[aria-current='page'] {
+        font-weight: bold;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  @media (min-width: 48rem) {
+    .tabs a {
+      padding-inline: var(--space-lg);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .tabs a {
+      padding-inline: var(--space-xl);
+    }
+  }
+</style>

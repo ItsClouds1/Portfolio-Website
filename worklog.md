@@ -65,3 +65,9 @@
 
 - Added one layout for every page, so the page title format, metadata, and global styles are set in a single place.
 - Made the page a flex column where the content area takes the remaining height. The footer stays at the bottom on short pages without any fixed header or footer heights.
+
+### Header area
+
+- Built the header as two full-width rows: the site name on top, and a shorter navigation row below it.
+- Used a three-column grid for the navigation row. The equal side columns keep the tabs centered and reserve space for scroll buttons, which will only be needed once there are more tabs.
+- Marked the current tab with `aria-current="page"` and styled it from that attribute, so what is shown and what screen readers announce always match.

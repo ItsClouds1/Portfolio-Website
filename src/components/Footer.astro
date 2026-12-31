@@ -7,37 +7,51 @@ const links = [
 
 <footer>
   <div class="content-width">
-    <ul class="links" role="list">
-      {
-        links.map(({ name, url }) => (
-          <li>
-            <a href={url} target="_blank" rel="noopener noreferrer">
-              {name}
-            </a>
-          </li>
-        ))
-      }
-    </ul>
-    <p>© 2026 CRII</p>
+    <div class="footer-box">
+      <ul class="links" role="list">
+        {
+          links.map(({ name, url }) => (
+            <li>
+              <a href={url} target="_blank" rel="noopener noreferrer">
+                {name}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p>© 2026 CRII</p>
+    </div>
   </div>
 </footer>
 
 <style>
   footer {
-    padding-block: var(--space-lg);
-    border-top: var(--border-default);
+    padding-block: var(--space-md);
+    background-color: var(--color-box-depth-1);
   }
 
-  .content-width {
+  .footer-box {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: var(--space-sm);
+    padding: var(--space-md);
+    background-color: var(--color-box-depth-2);
   }
 
   .links {
     display: flex;
-    gap: var(--space-lg);
+    gap: var(--space-sm);
     list-style: none;
+
+    a {
+      display: block;
+      padding: var(--space-2xs) var(--space-sm);
+      background-color: var(--color-box-depth-3);
+
+      &:hover {
+        background-color: var(--color-highlight);
+      }
+    }
   }
 </style>

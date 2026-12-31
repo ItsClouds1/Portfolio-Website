@@ -1,4 +1,4 @@
-<section id="about-me" class="content-width">
+<section id="about-me">
   <h2>About Me</h2>
   <p>
     This is placeholder text. A short introduction is coming soon. It will cover background,
@@ -10,8 +10,10 @@
   section {
     display: grid;
     gap: var(--space-md);
-    /* Margin, not padding, so /#about-me lands right on the heading */
-    margin-top: var(--space-section-gap);
+    padding: var(--space-md);
+    background-color: var(--color-box-depth-2);
+    /* Skips the padding, so /#about-me lands right on the heading */
+    scroll-margin-top: calc(-1 * var(--space-md));
   }
 
   p {

@@ -8,10 +8,22 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <BaseLayout>
   <h1 class="visually-hidden">CRII Portfolio</h1>
 
-  <section aria-label="About">
+  <section class="about" aria-label="About">
     <ImageSection />
-    <AboutMe />
+    <div class="content-width">
+      <AboutMe />
+    </div>
   </section>
 
   <Skills />
 </BaseLayout>
+
+<style>
+  .about {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    padding-bottom: var(--space-md);
+    background-color: var(--color-box-depth-1);
+  }
+</style>

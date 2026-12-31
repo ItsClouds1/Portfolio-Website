@@ -3,16 +3,27 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout title="Projects" description="Projects in this portfolio.">
-  <section class="content-width">
-    <h1>Projects</h1>
-    <p>Projects will be listed here soon.</p>
+  <section>
+    <div class="content-width">
+      <h1>Projects</h1>
+      <p>Projects will be listed here soon.</p>
+    </div>
   </section>
 </BaseLayout>
 
 <style>
   section {
+    padding-block: var(--space-md);
+    background-color: var(--color-box-depth-1);
+  }
+
+  .content-width {
     display: grid;
     gap: var(--space-md);
-    padding-block: var(--space-section-gap);
+  }
+
+  p {
+    padding: var(--space-md);
+    background-color: var(--color-box-depth-2);
   }
 </style>

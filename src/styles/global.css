@@ -3,10 +3,13 @@
   /* Colors */
   --color-background: #ffffff;
   --color-text: #1a1a1a;
-  --color-border: #767676;
-  --color-placeholder-box: #ebebeb;
-  --color-placeholder-image: #cccccc;
-  --color-placeholder-avatar: #a6a6a6;
+  --color-highlight: #ffffff;
+
+  /* Box shades by nesting depth: the outermost box is darkest, each child is lighter */
+  --color-box-depth-1: #cccccc;
+  --color-box-depth-2: #dadada;
+  --color-box-depth-3: #e9e9e9;
+  --color-box-depth-4: #f8f8f8;
 
   /* Spacing */
   --space-2xs: 0.25rem;
@@ -16,7 +19,7 @@
   --space-lg: 1.5rem;
   --space-xl: 2rem;
   --space-page-side: clamp(1rem, 4vw, 3rem);
-  --space-section-gap: clamp(2.5rem, 6vw, 5rem);
+  --space-section-gap: clamp(1rem, 2.5vw, 2rem);
 
   /* Fonts */
   --font-family-base: system-ui, sans-serif;
@@ -28,8 +31,7 @@
   --font-size-heading-2: clamp(1.5rem, 1.35rem + 0.75vw, 2rem);
   --font-size-heading-3: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
 
-  /* Borders and widths */
-  --border-default: 1px solid var(--color-border);
+  /* Widths */
   --width-content-max: 90rem;
   --width-text-max: 65ch;
 

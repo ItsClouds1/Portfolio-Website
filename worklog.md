@@ -58,6 +58,7 @@
 
 - Added `src/styles/global.css` with a small reset, a system font stack, and variables for every color, spacing step, and font size. Later visual changes can then be made in one place.
 - Kept the colors to flat grays, since this version is about structure. The color palette comes later.
+- Shaded boxes by nesting depth instead of outlining them. The outermost box is the darkest gray and each box inside it is a step lighter. Every margin and padding is then visible at a glance, which makes spacing easy to judge before the final design. Each depth has its own variable.
 - Used `clamp()` for font sizes and page spacing so they scale smoothly between screen sizes, which keeps the number of breakpoints at two.
 - Stored each breakpoint as a variable for reference only, because CSS variables do not work inside `@media` conditions.
 
@@ -92,7 +93,7 @@
 ### About Me section
 
 - Added the section with placeholder text that says the introduction is still to come.
-- Gave it the ID `about-me` so it can be linked to directly. The space above it is a margin rather than padding, so the link lands on the heading itself.
+- Gave it the ID `about-me` so it can be linked to directly. A scroll offset cancels out the box padding, so the link lands on the heading itself.
 - Limited the text width to about 65 characters per line, which keeps it readable on wide screens.
 
 ### Skills data
@@ -105,5 +106,5 @@
 
 - Rendered every section, category, and item from the skills file, with nothing repeated in the markup.
 - Placed the sections in a wrapping flex row. Programming Languages always takes a full, centered row, because its short list left a large gap beside the longer sections. The other two sit side by side below it when there is enough width and stack when there is not.
-- Put borders around the sections but not the categories. With tags already bordered, a third layer of boxes added clutter and too much empty space between categories.
+- Gave sections, categories, and tags their own shade, following the nesting depth. Filled boxes separate the categories clearly without the clutter of an outline on every layer.
 - Placed the categories in an auto-fitting grid, so the number of columns follows the space available instead of fixed breakpoints.

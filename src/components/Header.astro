@@ -35,12 +35,12 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 
 <style>
   header {
-    border-bottom: var(--border-default);
+    padding-bottom: var(--space-xs);
+    background-color: var(--color-box-depth-1);
   }
 
   .top-row {
     padding-block: var(--space-md);
-    border-bottom: var(--border-default);
   }
 
   .site-name {
@@ -52,17 +52,17 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 
   nav {
     display: grid;
+    background-color: var(--color-box-depth-2);
     /* Equal side columns keep the tabs centered */
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   }
 
   .side-box {
-    background-color: var(--color-placeholder-box);
+    background-color: var(--color-box-depth-3);
   }
 
   .tabs {
     display: flex;
-    border-inline: var(--border-default);
     list-style: none;
 
     a {

@@ -58,7 +58,7 @@
 
 - Added `src/styles/global.css` with a small reset, a system font stack, and variables for every color, spacing step, and font size. Later visual changes can then be made in one place.
 - Kept the colors to flat grays, since this version is about structure. The color palette comes later.
-- Shaded boxes by nesting depth instead of outlining them. The outermost box is the darkest gray and each box inside it is a step lighter. Every margin and padding is then visible at a glance, which makes spacing easy to judge before the final design. Each depth has its own variable.
+- Shaded boxes by nesting depth instead of outlining them. The area behind the sections is nearly white. On top of it, the outer box is the darkest gray and each box inside it is a step lighter. Every margin and padding is then visible at a glance, which makes spacing easy to judge before the final design. Each depth has its own variable.
 - Used `clamp()` for font sizes and page spacing so they scale smoothly between screen sizes, which keeps the number of breakpoints at two.
 - Stored each breakpoint as a variable for reference only, because CSS variables do not work inside `@media` conditions.
 
@@ -66,7 +66,7 @@
 
 - Added one layout for every page, so the page title format, metadata, and global styles are set in a single place.
 - Made the page a flex column where the content area takes the remaining height. The footer stays at the bottom on short pages without any fixed header or footer heights.
-- Let the header, page sections, and footer touch, with no white gaps between them. Spacing comes from the padding inside each section, so the page reads as one continuous surface. The area behind the sections uses the same shade, because some display scaling settings otherwise show a faint line where two sections meet.
+- Let the header, page sections, and footer touch, with no white gaps between them. Spacing comes from the padding inside each section, so the page reads as one continuous surface. They all show one shared background color, because separate backgrounds left a faint line where two sections met at some display scaling settings.
 - Limited the whole page to 1440px and centered it, with plain white on both sides. Every section then shares the same edges, and nothing stretches too wide on a monitor.
 
 ### Header area
@@ -74,8 +74,8 @@
 - Built the header as two full-width rows: the site name on top, and a shorter navigation row below it.
 - Made the full site title a link to the home page, which is where visitors expect it to lead.
 - Used a three-column grid for the navigation row. The equal side columns reserve space for scroll buttons, which will only be needed once there are more tabs.
-- Gave the navigation bar the same color as the content area through one shared variable, with a line between them. They read as one surface but stay clearly separated. Each tab is only as wide as its text plus padding, and turns white on hover, so the highlight is what marks it as a button.
-- Kept the title row white so the site name stands out from the gray content below.
+- Gave the navigation bar the same color as the content area through one shared variable, with a line between them. They read as one surface but stay clearly separated. Each tab is only as wide as its text plus padding, and turns gray on hover, so the highlight is what marks it as a button.
+- Kept the title row white, so it reads as separate from the navigation and content below it.
 - Marked the current tab with `aria-current="page"` and styled it from that attribute, so what is shown and what screen readers announce always match.
 
 ### Footer area
@@ -140,3 +140,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Footer gap:** the section and footer padding added up to a double gap, so the extra padding was removed. The footer was also tried directly below the content, but on short pages it ended up in the middle of the screen, so it went back to the bottom.
 - **Programming languages alignment:** the section was centered while the other two were on the left. It moved to the left so the titles and arrows line up.
 - **Counts:** each section title briefly showed how many items it held. The number added little and wrapped onto a second line on phones, so it was removed.
+- **Lighter background:** the navigation and content area changed from the darkest gray to nearly white, which makes the page feel less heavy and lets the boxes stand out. The tab highlight changed from white to gray so it stays visible.

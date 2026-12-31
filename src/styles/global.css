@@ -6,11 +6,13 @@
   --color-highlight: #ffffff;
   --color-line: #767676;
 
-  /* Box shades by nesting depth: the outermost box is darkest, each child is lighter */
-  --color-box-depth-1: #cccccc;
-  --color-box-depth-2: #dadada;
-  --color-box-depth-3: #e9e9e9;
-  --color-box-depth-4: #f8f8f8;
+  /* Shared by the nav bar and the area behind all sections */
+  --color-content-area: #f8f8f8;
+
+  /* Box shades by nesting depth: the outer box is darkest, each child is lighter */
+  --color-box-depth-1: #dadada;
+  --color-box-depth-2: #e9e9e9;
+  --color-box-depth-3: #f8f8f8;
 
   /* Spacing */
   --space-2xs: 0.25rem;
@@ -56,8 +58,7 @@ html {
 }
 
 body {
-  /* Matches the outer sections, so no light lines show where they meet */
-  background-color: var(--color-box-depth-1);
+  background-color: var(--color-content-area);
   color: var(--color-text);
   font-family: var(--font-family-base);
   font-size: var(--font-size-base);

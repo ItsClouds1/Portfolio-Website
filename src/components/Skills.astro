@@ -45,7 +45,6 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
 <style>
   #skills {
     padding-block: var(--space-md);
-    background-color: var(--color-box-depth-1);
 
     --width-skill-column: 18rem;
     --space-skill-gap: var(--space-xs);
@@ -63,7 +62,7 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
   }
 
   .skill-section {
-    background-color: var(--color-box-depth-2);
+    background-color: var(--color-box-depth-1);
 
     summary {
       display: flex;
@@ -125,6 +124,6 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
     flex-direction: column;
     gap: var(--space-xs);
     padding: var(--space-xs);
-    background-color: var(--color-box-depth-3);
+    background-color: var(--color-box-depth-2);
   }
 </style>

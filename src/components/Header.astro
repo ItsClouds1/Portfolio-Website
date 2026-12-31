@@ -51,7 +51,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     /* The equal side columns are reserved for scroll buttons */
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     /* Same color as the content area, with a line between them */
-    background-color: var(--color-box-depth-1);
+    background-color: var(--color-content-area);
     border-bottom: 1px solid var(--color-line);
   }
 
@@ -65,8 +65,9 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
       padding: var(--space-xs) var(--space-md);
       text-decoration: none;
 
+      /* White would not show on the light nav bar */
       &:hover {
-        background-color: var(--color-highlight);
+        background-color: var(--color-box-depth-2);
       }
 
       &[aria-current='page'] {

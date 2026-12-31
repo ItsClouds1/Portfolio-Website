@@ -86,7 +86,7 @@
 
 ### Home and projects pages
 
-- Replaced the starter page with the home page at `/`. Its main heading is visually hidden, because the design opens with an image, while screen readers and search engines still need a page title in the content.
+- Replaced the starter page with the home page at `/`. Its main heading is visually hidden, because the header already shows the site title, while screen readers and search engines still need a page title in the content.
 - Kept the home page at `/` instead of moving it to `/home`. The root is the address people type and share, so a separate home address would only add a redirect.
 - Added a stub page at `/projects` so the navigation works before the project list exists.
 
@@ -95,6 +95,7 @@
 - Added labeled placeholder boxes for the main image and the avatar, so their size and position can be judged before the real images exist.
 - Gave the image a fluid height and the avatar a fluid square size, so both scale with the screen without extra breakpoints.
 - Doubled the avatar box so it is the focus of the section, and raised the image height so the box still has space around it.
+- Removed the whole section from the page for now. Empty placeholders push the real content down, especially on phones, and would look unfinished if this version were published. It will return once the images are ready.
 
 ### About Me section
 
@@ -131,3 +132,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Page width:** the image and gray section backgrounds used to reach the screen edges while the navigation stopped at 1440px. Everything now stops at the same width.
 - **Page titles:** every page now uses the same pattern, with the site name first and the page name after it.
 - **Programming languages:** the list now sits in the same light box as the other categories, without a title, so all three sections look consistent.
+- **Table of contents:** a clickable list of sections was considered to cut down on scrolling on phones. It is saved for the modernized design, where it can be planned with the rest of the navigation.

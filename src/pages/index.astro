@@ -1,6 +1,5 @@
 ---
 import AboutMe from '../components/AboutMe.astro';
-import ImageSection from '../components/ImageSection.astro';
 import Skills from '../components/Skills.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
@@ -9,7 +8,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <h1 class="visually-hidden">CRII Portfolio</h1>
 
   <section class="about" aria-label="About">
-    <ImageSection />
     <div class="content-width">
       <AboutMe />
     </div>
@@ -20,10 +18,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <style>
   .about {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-md);
-    padding-bottom: var(--space-md);
+    padding-block: var(--space-md);
     background-color: var(--color-box-depth-1);
   }
 </style>

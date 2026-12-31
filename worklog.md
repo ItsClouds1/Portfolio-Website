@@ -53,3 +53,10 @@
 
 - Turned off the Astro development toolbar in `astro.config.mjs` so the local site matches what visitors see. It was never part of the production build.
 - Kept the default address, http://localhost:4321, as the only one the project uses.
+
+### Global CSS
+
+- Added `src/styles/global.css` with a small reset, a system font stack, and variables for every color, spacing step, and font size. Later visual changes can then be made in one place.
+- Kept the colors to flat grays, since this version is about structure. The color palette comes later.
+- Used `clamp()` for font sizes and page spacing so they scale smoothly between screen sizes, which keeps the number of breakpoints at two.
+- Stored each breakpoint as a variable for reference only, because CSS variables do not work inside `@media` conditions.

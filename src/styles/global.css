@@ -1,0 +1,109 @@
+/* Variables: names go from general to specific */
+:root {
+  /* Colors */
+  --color-background: #ffffff;
+  --color-text: #1a1a1a;
+  --color-border: #767676;
+  --color-placeholder-box: #ebebeb;
+  --color-placeholder-image: #cccccc;
+  --color-placeholder-avatar: #a6a6a6;
+
+  /* Spacing */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-page-side: clamp(1rem, 4vw, 3rem);
+  --space-section-gap: clamp(2.5rem, 6vw, 5rem);
+
+  /* Fonts */
+  --font-family-base: system-ui, sans-serif;
+  --font-line-height-base: 1.5;
+  --font-line-height-heading: 1.2;
+  --font-size-small: 0.875rem;
+  --font-size-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --font-size-heading-1: clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem);
+  --font-size-heading-2: clamp(1.5rem, 1.35rem + 0.75vw, 2rem);
+  --font-size-heading-3: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+
+  /* Borders and widths */
+  --border-default: 1px solid var(--color-border);
+  --width-content-max: 90rem;
+  --width-text-max: 65ch;
+
+  /* Breakpoints: var() does not work inside @media, use the plain value there */
+  --breakpoint-medium: 48rem;
+  --breakpoint-large: 64rem;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base */
+html {
+  text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: var(--font-line-height-base);
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: var(--font-line-height-heading);
+}
+
+h1 {
+  font-size: var(--font-size-heading-1);
+}
+
+h2 {
+  font-size: var(--font-size-heading-2);
+}
+
+h3 {
+  font-size: var(--font-size-heading-3);
+}
+
+h4 {
+  font-size: var(--font-size-base);
+}
+
+a {
+  color: inherit;
+}
+
+/* Utilities */
+
+/* Fluid content width with side padding */
+.content-width {
+  width: 100%;
+  max-width: var(--width-content-max);
+  margin-inline: auto;
+  padding-inline: var(--space-page-side);
+}
+
+/* Hidden on screen, still read by screen readers and search engines */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

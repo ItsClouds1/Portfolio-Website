@@ -65,7 +65,7 @@
 ### Base layout
 
 - Added one layout for every page, so the page title format, metadata, and global styles are set in a single place.
-- Let the footer follow the content directly instead of staying at the bottom of the screen. The page background still fills the screen, so a short page leaves plain gray below the footer.
+- Made the page a flex column where the content area takes the remaining height. The footer stays at the bottom on short pages without any fixed header or footer heights.
 - Let the header, page sections, and footer touch, with no white gaps between them. Spacing comes from the padding inside each section, so the page reads as one continuous surface. The area behind the sections uses the same shade, because some display scaling settings otherwise show a faint line where two sections meet.
 - Limited the whole page to 1440px and centered it, with plain white on both sides. Every section then shares the same edges, and nothing stretches too wide on a monitor.
 
@@ -138,4 +138,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Foldable skills:** the sections were always fully shown at first. On phones that made a very long page, so they can now be opened and closed.
 - **Category layout:** categories were in a grid, where a short one stretched to match a long one beside it and left empty space. Columns let short categories stack closely.
 - **Navigation color:** the bar was a lighter gray than the content. It now matches, and a line does the separating instead.
-- **Footer gap:** the content area used to stretch to fill the screen, which left a large gap above the footer once sections could be closed. The section and footer padding also added up. Both were removed, so the gap now matches the spacing between sections.
+- **Footer gap:** the section and footer padding added up to a double gap, so the extra padding was removed. The footer was also tried directly below the content, but on short pages it ended up in the middle of the screen, so it went back to the bottom.

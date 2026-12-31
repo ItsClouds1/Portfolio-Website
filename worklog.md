@@ -98,3 +98,9 @@
 - Stored the skills in `src/data/skills.yaml`, separate from the page, so the list can be updated without touching any markup.
 - Loaded the file through an Astro content collection with a schema. A missing title or a wrongly shaped section now stops the build with a clear message instead of showing up as a broken page.
 - Gave each section an order number, because Astro does not guarantee the order of collection entries.
+
+### Skills section
+
+- Rendered every section, category, and item from the skills file, with nothing repeated in the markup.
+- Placed the three sections in a wrapping flex row. They sit side by side when there is enough width and move below one another when there is not.
+- Placed the category boxes in an auto-fitting grid, so the number of columns follows the space available instead of fixed breakpoints.

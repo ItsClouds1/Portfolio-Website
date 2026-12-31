@@ -1,0 +1,78 @@
+---
+import { getCollection } from 'astro:content';
+import TagList from './TagList.astro';
+
+const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<section id="skills" class="content-width">
+  <h2>Skills</h2>
+
+  <div class="skill-sections">
+    {
+      sections.map(({ data }) => (
+        <section class="skill-section">
+          <h3>{data.title}</h3>
+
+          {data.items && <TagList items={data.items} />}
+
+          {data.categories && (
+            <div class="categories">
+              {data.categories.map(({ name, items }) => (
+                <div class="category">
+                  <h4>{name}</h4>
+                  <TagList items={items} />
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+      ))
+    }
+  </div>
+</section>
+
+<style>
+  #skills {
+    display: grid;
+    gap: var(--space-lg);
+    margin-block: var(--space-section-gap);
+
+    /* Smallest widths before a section or box moves to the next row */
+    --width-skill-section-min: 24rem;
+    --width-skill-category-min: 12rem;
+  }
+
+  /* Sections sit side by side and move below when the row is too narrow */
+  .skill-sections {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xl);
+  }
+
+  .skill-section {
+    display: flex;
+    flex: 1 1 var(--width-skill-section-min);
+    flex-direction: column;
+    gap: var(--space-md);
+    min-width: 0;
+  }
+
+  .categories {
+    display: grid;
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(min(100%, var(--width-skill-category-min)), 1fr)
+    );
+    gap: var(--space-md);
+  }
+
+  .category {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    min-width: 0;
+    padding: var(--space-md);
+    border: var(--border-default);
+  }
+</style>

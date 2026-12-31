@@ -114,6 +114,8 @@
 - Rendered every section, category, and item from the skills file, with nothing repeated in the markup.
 - Kept the gap below the heading small, so it reads as part of the content under it.
 - Stacked the three sections at every width, with Programming Languages centered because it is a single short list.
+- Made each section foldable with the browser's built-in `<details>` element, so no scripts are needed and keyboard and screen reader support come with it. Programming Languages starts open as a preview and the two longer sections start closed, which keeps the page short on phones.
+- Showed a count next to each section title, calculated from the skills file, so visitors can see how much a closed section holds.
 - Gave sections, categories, and tags their own shade, following the nesting depth. Filled boxes separate the categories clearly without the clutter of an outline on every layer.
 - Placed the categories in an auto-fitting grid, so the number of columns follows the space available instead of fixed breakpoints.
 
@@ -133,3 +135,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Page titles:** every page now uses the same pattern, with the site name first and the page name after it.
 - **Programming languages:** the list now sits in the same light box as the other categories, without a title, so all three sections look consistent.
 - **Table of contents:** a clickable list of sections was considered to cut down on scrolling on phones. It is saved for the modernized design, where it can be planned with the rest of the navigation.
+- **Foldable skills:** the sections were always fully shown at first. On phones that made a very long page, so they can now be opened and closed.

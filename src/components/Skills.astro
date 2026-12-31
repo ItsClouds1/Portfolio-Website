@@ -11,27 +11,32 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
 
     <div class="skill-sections">
       {
-        sections.map(({ data }) => (
-          <section class:list={['skill-section', { centered: data.items }]}>
-            <h3>{data.title}</h3>
+        sections.map(({ data }, index) => (
+          <details class:list={['skill-section', { centered: data.items }]} open={index === 0}>
+            <summary>
+              <h3>{data.title}</h3>
+              <span>({(data.items ?? data.categories).length} {data.countLabel})</span>
+            </summary>
 
-            {data.items && (
-              <div class="category">
-                <TagList items={data.items} />
-              </div>
-            )}
+            <div class="skill-content">
+              {data.items && (
+                <div class="category">
+                  <TagList items={data.items} />
+                </div>
+              )}
 
-            {data.categories && (
-              <div class="categories">
-                {data.categories.map(({ name, items }) => (
-                  <div class="category">
-                    <h4>{name}</h4>
-                    <TagList items={items} />
-                  </div>
-                ))}
-              </div>
-            )}
-          </section>
+              {data.categories && (
+                <div class="categories">
+                  {data.categories.map(({ name, items }) => (
+                    <div class="category">
+                      <h4>{name}</h4>
+                      <TagList items={items} />
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          </details>
         ))
       }
     </div>
@@ -59,17 +64,56 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
   }
 
   .skill-section {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-sm);
-    padding: var(--space-md);
     background-color: var(--color-box-depth-2);
+
+    summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-2xs) var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      cursor: pointer;
+
+      /* Arrow: points right when closed, down when open */
+      &::before {
+        content: '';
+        width: 0.75rem;
+        aspect-ratio: 1;
+        background-color: currentColor;
+        clip-path: polygon(15% 0, 85% 50%, 15% 100%);
+      }
+
+      /* Hides the default arrow in Safari */
+      &::-webkit-details-marker {
+        display: none;
+      }
+
+      &:hover {
+        background-color: var(--color-highlight);
+      }
+
+      &:focus-visible {
+        outline: 3px solid var(--color-text);
+        outline-offset: -3px;
+      }
+    }
+
+    &[open] summary::before {
+      rotate: 90deg;
+    }
+  }
+
+  .skill-content {
+    padding: var(--space-2xs) var(--space-md) var(--space-md);
   }
 
   /* A section with one flat list is centered */
   .centered {
     --tag-list-justify: center;
-    text-align: center;
+
+    summary {
+      justify-content: center;
+    }
   }
 
   .categories {

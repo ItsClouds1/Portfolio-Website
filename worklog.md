@@ -66,6 +66,7 @@
 
 - Added one layout for every page, so the page title format, metadata, and global styles are set in a single place.
 - Made the page a flex column where the content area takes the remaining height. The footer stays at the bottom on short pages without any fixed header or footer heights.
+- Let the header, page sections, and footer touch, with no white gaps between them. Spacing comes from the padding inside each section, so the page reads as one continuous surface.
 
 ### Header area
 

@@ -19,7 +19,6 @@
   --space-lg: 1.5rem;
   --space-xl: 2rem;
   --space-page-side: clamp(1rem, 4vw, 3rem);
-  --space-section-gap: clamp(1rem, 2.5vw, 2rem);
 
   /* Fonts */
   --font-family-base: system-ui, sans-serif;

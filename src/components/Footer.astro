@@ -1,0 +1,50 @@
+---
+const links = [
+  { name: 'GitHub', url: 'https://github.com/ItsClouds1' },
+  { name: 'LinkedIn', url: 'https://www.linkedin.com/in/corey-ritch-ii/' },
+];
+---
+
+<footer>
+  <div class="content-width">
+    <ul class="links" role="list">
+      {
+        links.map(({ name, url }) => (
+          <li>
+            <a href={url} target="_blank" rel="noopener noreferrer">
+              {name}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p>© 2026 CRII</p>
+  </div>
+</footer>
+
+<style>
+  footer {
+    padding-block: var(--space-lg);
+    border-top: var(--border-default);
+  }
+
+  .content-width {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-sm);
+  }
+
+  .links {
+    display: flex;
+    gap: var(--space-lg);
+    list-style: none;
+  }
+
+  @media (min-width: 48rem) {
+    .content-width {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  }
+</style>

@@ -71,3 +71,8 @@
 - Built the header as two full-width rows: the site name on top, and a shorter navigation row below it.
 - Used a three-column grid for the navigation row. The equal side columns keep the tabs centered and reserve space for scroll buttons, which will only be needed once there are more tabs.
 - Marked the current tab with `aria-current="page"` and styled it from that attribute, so what is shown and what screen readers announce always match.
+
+### Footer area
+
+- Added GitHub and LinkedIn links that open in a new tab with `rel="noopener noreferrer"`, so the opened site gets no access to this one.
+- Stacked the links and copyright on phones, and placed them on opposite sides from the 48rem breakpoint up.

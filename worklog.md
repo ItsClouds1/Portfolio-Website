@@ -110,6 +110,18 @@
 
 - Rendered every section, category, and item from the skills file, with nothing repeated in the markup.
 - Kept the gap below the heading small, so it reads as part of the content under it.
-- Placed the sections in a wrapping flex row. Programming Languages always takes a full, centered row, because its short list left a large gap beside the longer sections. The other two sit side by side below it when there is enough width and stack when there is not.
+- Stacked the three sections at every width, with Programming Languages centered because it is a single short list.
 - Gave sections, categories, and tags their own shade, following the nesting depth. Filled boxes separate the categories clearly without the clutter of an outline on every layer.
 - Placed the categories in an auto-fitting grid, so the number of columns follows the space available instead of fixed breakpoints.
+
+### Changes after review
+
+The layout was reviewed in the browser and adjusted in rounds. These are the changes and the reasons for them.
+
+- **Boxes:** outlines around categories were removed, then replaced with filled shades. The outlines added clutter, but the categories still needed separating.
+- **Spacing:** the gaps between categories and below the Skills heading were reduced so related content sits together.
+- **Avatar:** the box was doubled in size, and its label shortened to "Me".
+- **Header:** the title grew from a short name to the full site title. The navigation went through a full-width version with stretched tabs, which looked heavy, and settled on one flat bar with tabs sized to their text.
+- **Section gaps:** white gaps between the page sections were tried and removed, because they broke the page into separate pieces.
+- **Footer:** the links and copyright were centered, and the links changed from boxes to plain text.
+- **Skills layout:** the sections first wrapped side by side on wide screens. Two dense groups next to each other were hard to scan, so they are now stacked and use the full width.

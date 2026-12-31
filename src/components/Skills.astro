@@ -12,7 +12,7 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
     <div class="skill-sections">
       {
         sections.map(({ data }) => (
-          <section class:list={['skill-section', { 'full-row': data.items }]}>
+          <section class:list={['skill-section', { centered: data.items }]}>
             <h3>{data.title}</h3>
 
             {data.items && <TagList items={data.items} />}
@@ -39,8 +39,7 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
     padding-block: var(--space-md);
     background-color: var(--color-box-depth-1);
 
-    /* Smallest widths before a section or category moves to the next row */
-    --width-skill-section-min: 24rem;
+    /* Smallest width before a category moves to the next row */
     --width-skill-category-min: 12rem;
   }
 
@@ -49,27 +48,23 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
     gap: var(--space-sm);
   }
 
-  /* Sections sit side by side and move below when the row is too narrow */
   .skill-sections {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
     gap: var(--space-md);
   }
 
   .skill-section {
     display: flex;
-    flex: 1 1 var(--width-skill-section-min);
     flex-direction: column;
     gap: var(--space-sm);
-    min-width: 0;
     padding: var(--space-md);
     background-color: var(--color-box-depth-2);
   }
 
-  /* A section with one flat list gets its own centered row */
-  .full-row {
+  /* A section with one flat list is centered */
+  .centered {
     --tag-list-justify: center;
-    flex-basis: 100%;
     text-align: center;
   }
 

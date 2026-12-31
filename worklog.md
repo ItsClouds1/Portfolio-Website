@@ -87,6 +87,7 @@
 ### Home and projects pages
 
 - Replaced the starter page with the home page at `/`. Its main heading is visually hidden, because the design opens with an image, while screen readers and search engines still need a page title in the content.
+- Kept the home page at `/` instead of moving it to `/home`. The root is the address people type and share, so a separate home address would only add a redirect.
 - Added a stub page at `/projects` so the navigation works before the project list exists.
 
 ### Image section
@@ -128,3 +129,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Skills layout:** the sections first wrapped side by side on wide screens. Two dense groups next to each other were hard to scan, so they are now stacked and use the full width.
 - **Current tab:** it is now only bold, not bold and underlined. One signal is enough, and underlines are left for links.
 - **Page width:** the image and gray section backgrounds used to reach the screen edges while the navigation stopped at 1440px. Everything now stops at the same width.
+- **Page titles:** every page now uses the same pattern, with the site name first and the page name after it.

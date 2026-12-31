@@ -54,7 +54,8 @@ html {
 }
 
 body {
-  background-color: var(--color-background);
+  /* Matches the outer sections, so no light lines show where they meet */
+  background-color: var(--color-box-depth-1);
   color: var(--color-text);
   font-family: var(--font-family-base);
   font-size: var(--font-size-base);

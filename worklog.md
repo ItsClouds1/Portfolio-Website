@@ -103,6 +103,6 @@
 ### Skills section
 
 - Rendered every section, category, and item from the skills file, with nothing repeated in the markup.
-- Placed the three sections in a wrapping flex row. They sit side by side when there is enough width and move below one another when there is not.
+- Placed the sections in a wrapping flex row. Programming Languages always takes a full, centered row, because its short list left a large gap beside the longer sections. The other two sit side by side below it when there is enough width and stack when there is not.
 - Put borders around the sections but not the categories. With tags already bordered, a third layer of boxes added clutter and too much empty space between categories.
 - Placed the categories in an auto-fitting grid, so the number of columns follows the space available instead of fixed breakpoints.

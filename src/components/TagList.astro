@@ -10,6 +10,7 @@ const { items } = Astro.props;
   ul {
     display: flex;
     flex-wrap: wrap;
+    justify-content: var(--tag-list-justify, flex-start);
     gap: var(--space-xs);
     list-style: none;
   }

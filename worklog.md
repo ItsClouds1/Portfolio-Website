@@ -100,7 +100,7 @@
 ### About Me section
 
 - Added the section with placeholder text that says the introduction is still to come.
-- Gave it the ID `about-me` so it can be linked to directly. A scroll offset cancels out the box padding, so the link lands on the heading itself.
+- Gave it the ID `about-me` so it can be linked to directly. A scroll offset cancels out the box padding, so the link lands on the heading itself whenever the page is long enough to scroll.
 - Limited the text width to about 65 characters per line, which keeps it readable on wide screens.
 
 ### Skills data
@@ -141,3 +141,16 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Programming languages alignment:** the section was centered while the other two were on the left. It moved to the left so the titles and arrows line up.
 - **Counts:** each section title briefly showed how many items it held. The number added little and wrapped onto a second line on phones, so it was removed.
 - **Lighter background:** the navigation and content area changed from the darkest gray to a light gray, which makes the page feel less heavy and lets the boxes stand out. A nearly white shade was tried first, but it was hard to tell apart from the white header and page edges.
+
+### Checks
+
+- Built the layout mobile first, with base styles for phones and wider layouts added on top.
+- Checked it at phone (375px), half-screen (768px), laptop (1440px), and monitor (1920px) widths, plus 320px and 2560px as extremes. Nothing scrolls sideways at any of them.
+- Confirmed the skills sections open and close with both mouse and keyboard, and that the production build finishes without warnings.
+- Ran these checks in Microsoft Edge. Other browsers and physical phones are still to be tried.
+
+### Next Steps
+
+- v0.2: publish the current site on Netlify by connecting the GitHub repository and deploying from `main`.
+- v0.3: build the projects page, with a project schema, a list, and search. Only projects that have their own page will get a link.
+- Later: the image and avatar section, the table of contents, a site icon, the real introduction text, and the final color palette.

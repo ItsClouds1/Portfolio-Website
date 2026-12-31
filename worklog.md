@@ -74,7 +74,7 @@
 - Built the header as two full-width rows: the site name on top, and a shorter navigation row below it.
 - Made the full site title a link to the home page, which is where visitors expect it to lead.
 - Used a three-column grid for the navigation row. The equal side columns reserve space for scroll buttons, which will only be needed once there are more tabs.
-- Kept the navigation bar one flat shade. Each tab is only as wide as its text plus padding, and turns white on hover, so the highlight is what marks it as a button.
+- Gave the navigation bar the same color as the content area through one shared variable, with a line between them. They read as one surface but stay clearly separated. Each tab is only as wide as its text plus padding, and turns white on hover, so the highlight is what marks it as a button.
 - Kept the title row white so the site name stands out from the gray content below.
 - Marked the current tab with `aria-current="page"` and styled it from that attribute, so what is shown and what screen readers announce always match.
 
@@ -137,3 +137,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Table of contents:** a clickable list of sections was considered to cut down on scrolling on phones. It is saved for the modernized design, where it can be planned with the rest of the navigation.
 - **Foldable skills:** the sections were always fully shown at first. On phones that made a very long page, so they can now be opened and closed.
 - **Category layout:** categories were in a grid, where a short one stretched to match a long one beside it and left empty space. Columns let short categories stack closely.
+- **Navigation color:** the bar was a lighter gray than the content. It now matches, and a line does the separating instead.

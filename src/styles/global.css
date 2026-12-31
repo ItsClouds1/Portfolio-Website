@@ -4,6 +4,7 @@
   --color-background: #ffffff;
   --color-text: #1a1a1a;
   --color-highlight: #ffffff;
+  --color-line: #767676;
 
   /* Box shades by nesting depth: the outermost box is darkest, each child is lighter */
   --color-box-depth-1: #cccccc;

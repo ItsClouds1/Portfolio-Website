@@ -5,11 +5,11 @@
 ### Development environment
 
 - Installed Node.js 26.15.1 (LTS). An LTS release gives long-term support and stays within the range Astro requires.
-- Installed the GitHub CLI and set Git to authenticate through it, so repository creation and pushes share one login.
+- Installed the GitHub CLI 2.108.0, alongside Git 2.56.1, and set Git to authenticate through it, so repository creation and pushes share one login.
 
 ### Astro project
 
-- Scaffolded the project from Astro's minimal template. Starting nearly empty keeps every layout and style decision deliberate, with no starter code to remove later.
+- Scaffolded the project with Astro 7.5.5 from its minimal template. Starting nearly empty keeps every layout and style decision deliberate, with no starter code to remove later.
 - Named the package `portfolio-website`.
 - Confirmed the development server responds at http://localhost:4321.
 
@@ -32,6 +32,10 @@
 
 - Replaced the starter README with the project's requirements, setup steps, and branch rules.
 - Pinned the exact Node.js version in `.nvmrc` so every device runs the same one.
+
+### Version review
+
+- Reviewed the setup, merged `dev` into `main`, and tagged the result `v0.0`. An annotated tag marks the exact commit that was reviewed.
 
 ### Next Steps
 

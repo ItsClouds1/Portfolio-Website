@@ -80,6 +80,7 @@
 ### Footer area
 
 - Added GitHub and LinkedIn links that open in a new tab with `rel="noopener noreferrer"`, so the opened site gets no access to this one.
+- Styled the links as plain text, since they lead to other sites and are not page controls like the navigation tabs.
 - Centered the links with the copyright line below them. The same layout works at every width, so the footer needs no breakpoints.
 
 ### Home and projects pages

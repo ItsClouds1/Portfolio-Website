@@ -48,8 +48,8 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
     padding-block: var(--space-md);
     background-color: var(--color-box-depth-1);
 
-    /* Smallest width before a category moves to the next row */
-    --width-skill-category-min: 12rem;
+    --width-skill-column: 18rem;
+    --space-skill-gap: var(--space-xs);
   }
 
   .content-width {
@@ -116,20 +116,24 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
     }
   }
 
+  /* As many columns as fit, one on phones. Categories read down each column */
   .categories {
-    display: grid;
-    grid-template-columns: repeat(
-      auto-fit,
-      minmax(min(100%, var(--width-skill-category-min)), 1fr)
-    );
-    gap: var(--space-xs);
+    columns: var(--width-skill-column);
+    column-gap: var(--space-skill-gap);
+
+    .category {
+      break-inside: avoid;
+
+      &:not(:last-child) {
+        margin-bottom: var(--space-skill-gap);
+      }
+    }
   }
 
   .category {
     display: flex;
     flex-direction: column;
     gap: var(--space-xs);
-    min-width: 0;
     padding: var(--space-xs);
     background-color: var(--color-box-depth-3);
   }

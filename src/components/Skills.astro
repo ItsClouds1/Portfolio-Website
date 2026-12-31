@@ -15,7 +15,11 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
           <section class:list={['skill-section', { centered: data.items }]}>
             <h3>{data.title}</h3>
 
-            {data.items && <TagList items={data.items} />}
+            {data.items && (
+              <div class="category">
+                <TagList items={data.items} />
+              </div>
+            )}
 
             {data.categories && (
               <div class="categories">

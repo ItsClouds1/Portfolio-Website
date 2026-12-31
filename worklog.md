@@ -130,3 +130,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Current tab:** it is now only bold, not bold and underlined. One signal is enough, and underlines are left for links.
 - **Page width:** the image and gray section backgrounds used to reach the screen edges while the navigation stopped at 1440px. Everything now stops at the same width.
 - **Page titles:** every page now uses the same pattern, with the site name first and the page name after it.
+- **Programming languages:** the list now sits in the same light box as the other categories, without a title, so all three sections look consistent.

@@ -1,16 +1,13 @@
 # Each section has either "items" or "categories". Sections are shown by "order".
-# "countLabel" is the word after the number in the section title, like "13 languages".
 
 - id: programming-languages
   order: 1
   title: Programming Languages
-  countLabel: languages
   items: [Python, C, Java, C#, HTML, CSS, JavaScript, SQL, TypeScript, Assembly, C++, Lisp, R]
 
 - id: specializations-libraries
   order: 2
   title: Specializations & Libraries
-  countLabel: categories
   categories:
     - name: Parallel Computing
       items: [Pthread, OpenMP, MPI, CUDA]
@@ -38,7 +35,6 @@
 - id: platforms-tools
   order: 3
   title: Platforms & Tools
-  countLabel: categories
   categories:
     - name: Build Tools & Package Managers
       items: [Pip, Makefile, npm, Gradle]

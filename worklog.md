@@ -115,7 +115,6 @@
 - Kept the gap below the heading small, so it reads as part of the content under it.
 - Stacked the three sections at every width, all aligned to the left.
 - Made each section foldable with the browser's built-in `<details>` element, so no scripts are needed and keyboard and screen reader support come with it. Programming Languages starts open as a preview and the two longer sections start closed, which keeps the page short on phones.
-- Showed a count next to each section title, calculated from the skills file, so visitors can see how much a closed section holds.
 - Gave sections, categories, and tags their own shade, following the nesting depth. Filled boxes separate the categories clearly without the clutter of an outline on every layer.
 - Placed the categories in CSS columns that fit the space available, from one on phones to several on wide screens. The reading order goes down each column, then on to the next one.
 
@@ -140,3 +139,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Navigation color:** the bar was a lighter gray than the content. It now matches, and a line does the separating instead.
 - **Footer gap:** the section and footer padding added up to a double gap, so the extra padding was removed. The footer was also tried directly below the content, but on short pages it ended up in the middle of the screen, so it went back to the bottom.
 - **Programming languages alignment:** the section was centered while the other two were on the left. It moved to the left so the titles and arrows line up.
+- **Counts:** each section title briefly showed how many items it held. The number added little and wrapped onto a second line on phones, so it was removed.

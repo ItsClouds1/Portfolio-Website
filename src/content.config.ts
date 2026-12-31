@@ -10,7 +10,6 @@ const skills = defineCollection({
     .object({
       order: z.number(),
       title: z.string(),
-      countLabel: z.string(),
       items: itemList.optional(),
       categories: z.array(z.object({ name: z.string(), items: itemList })).min(1).optional(),
     })

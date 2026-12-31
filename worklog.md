@@ -75,7 +75,7 @@
 ### Footer area
 
 - Added GitHub and LinkedIn links that open in a new tab with `rel="noopener noreferrer"`, so the opened site gets no access to this one.
-- Stacked the links and copyright on phones, and placed them on opposite sides from the 48rem breakpoint up.
+- Centered the links with the copyright line below them. The same layout works at every width, so the footer needs no breakpoints.
 
 ### Home and projects pages
 

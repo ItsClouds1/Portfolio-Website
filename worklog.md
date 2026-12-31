@@ -76,3 +76,8 @@
 
 - Added GitHub and LinkedIn links that open in a new tab with `rel="noopener noreferrer"`, so the opened site gets no access to this one.
 - Stacked the links and copyright on phones, and placed them on opposite sides from the 48rem breakpoint up.
+
+### Home and projects pages
+
+- Replaced the starter page with the home page at `/`. Its main heading is visually hidden, because the design opens with an image, while screen readers and search engines still need a page title in the content.
+- Added a stub page at `/projects` so the navigation works before the project list exists.

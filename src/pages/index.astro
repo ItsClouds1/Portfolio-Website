@@ -1,7 +1,12 @@
 ---
+import ImageSection from '../components/ImageSection.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout>
   <h1 class="visually-hidden">CRII Portfolio</h1>
+
+  <section aria-label="About">
+    <ImageSection />
+  </section>
 </BaseLayout>

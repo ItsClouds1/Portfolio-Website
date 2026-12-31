@@ -81,3 +81,8 @@
 
 - Replaced the starter page with the home page at `/`. Its main heading is visually hidden, because the design opens with an image, while screen readers and search engines still need a page title in the content.
 - Added a stub page at `/projects` so the navigation works before the project list exists.
+
+### Image section
+
+- Added labeled placeholder boxes for the main image and the avatar, so their size and position can be judged before the real images exist.
+- Gave the image a fluid height and the avatar a fluid square size, so both scale with the screen without extra breakpoints.

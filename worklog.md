@@ -60,3 +60,8 @@
 - Kept the colors to flat grays, since this version is about structure. The color palette comes later.
 - Used `clamp()` for font sizes and page spacing so they scale smoothly between screen sizes, which keeps the number of breakpoints at two.
 - Stored each breakpoint as a variable for reference only, because CSS variables do not work inside `@media` conditions.
+
+### Base layout
+
+- Added one layout for every page, so the page title format, metadata, and global styles are set in a single place.
+- Made the page a flex column where the content area takes the remaining height. The footer stays at the bottom on short pages without any fixed header or footer heights.

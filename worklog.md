@@ -105,6 +105,7 @@
 ### Skills section
 
 - Rendered every section, category, and item from the skills file, with nothing repeated in the markup.
+- Kept the gap below the heading small, so it reads as part of the content under it.
 - Placed the sections in a wrapping flex row. Programming Languages always takes a full, centered row, because its short list left a large gap beside the longer sections. The other two sit side by side below it when there is enough width and stack when there is not.
 - Gave sections, categories, and tags their own shade, following the nesting depth. Filled boxes separate the categories clearly without the clutter of an outline on every layer.
 - Placed the categories in an auto-fitting grid, so the number of columns follows the space available instead of fixed breakpoints.

@@ -12,7 +12,7 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
     <div class="skill-sections">
       {
         sections.map(({ data }, index) => (
-          <details class:list={['skill-section', { centered: data.items }]} open={index === 0}>
+          <details class="skill-section" open={index === 0}>
             <summary>
               <h3>{data.title}</h3>
               <span>({(data.items ?? data.categories).length} {data.countLabel})</span>
@@ -107,14 +107,6 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
     padding: var(--space-2xs) var(--space-md) var(--space-md);
   }
 
-  /* A section with one flat list is centered */
-  .centered {
-    --tag-list-justify: center;
-
-    summary {
-      justify-content: center;
-    }
-  }
 
   /* As many columns as fit, one on phones. Categories read down each column */
   .categories {

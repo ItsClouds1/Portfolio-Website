@@ -50,6 +50,7 @@
 
 /* Base */
 html {
+  background-color: var(--color-background);
   text-size-adjust: 100%;
 }
 

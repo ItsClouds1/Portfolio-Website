@@ -50,8 +50,6 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     display: grid;
     /* The equal side columns are reserved for scroll buttons */
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-    max-width: var(--width-content-max);
-    margin-inline: auto;
     background-color: var(--color-box-depth-3);
   }
 

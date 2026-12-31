@@ -28,10 +28,13 @@ const pageTitle = title ? `${title} | CRII` : 'CRII';
 </html>
 
 <style>
+  /* Wider screens show the white page background on both sides */
   body {
     display: flex;
     flex-direction: column;
+    max-width: var(--width-content-max);
     min-height: 100dvh;
+    margin-inline: auto;
   }
 
   /* Takes all the height the header and footer leave over */

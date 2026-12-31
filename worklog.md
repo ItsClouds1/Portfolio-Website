@@ -66,14 +66,15 @@
 
 - Added one layout for every page, so the page title format, metadata, and global styles are set in a single place.
 - Made the page a flex column where the content area takes the remaining height. The footer stays at the bottom on short pages without any fixed header or footer heights.
-- Let the header, page sections, and footer touch, with no white gaps between them. Spacing comes from the padding inside each section, so the page reads as one continuous surface. The page background uses the same shade, because some display scaling settings otherwise show a faint line where two sections meet.
+- Let the header, page sections, and footer touch, with no white gaps between them. Spacing comes from the padding inside each section, so the page reads as one continuous surface. The area behind the sections uses the same shade, because some display scaling settings otherwise show a faint line where two sections meet.
+- Limited the whole page to 1440px and centered it, with plain white on both sides. Every section then shares the same edges, and nothing stretches too wide on a monitor.
 
 ### Header area
 
 - Built the header as two full-width rows: the site name on top, and a shorter navigation row below it.
 - Made the full site title a link to the home page, which is where visitors expect it to lead.
 - Used a three-column grid for the navigation row. The equal side columns reserve space for scroll buttons, which will only be needed once there are more tabs.
-- Limited the navigation bar to the same 1440px width as the page content, in one flat shade. Each tab is only as wide as its text plus padding, and turns white on hover, so the highlight is what marks it as a button.
+- Kept the navigation bar one flat shade. Each tab is only as wide as its text plus padding, and turns white on hover, so the highlight is what marks it as a button.
 - Kept the title row white so the site name stands out from the gray content below.
 - Marked the current tab with `aria-current="page"` and styled it from that attribute, so what is shown and what screen readers announce always match.
 
@@ -126,3 +127,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Footer:** the links and copyright were centered, and the links changed from boxes to plain text.
 - **Skills layout:** the sections first wrapped side by side on wide screens. Two dense groups next to each other were hard to scan, so they are now stacked and use the full width.
 - **Current tab:** it is now only bold, not bold and underlined. One signal is enough, and underlines are left for links.
+- **Page width:** the image and gray section backgrounds used to reach the screen edges while the navigation stopped at 1440px. Everything now stops at the same width.

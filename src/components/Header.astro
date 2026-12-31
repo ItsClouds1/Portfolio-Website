@@ -65,9 +65,8 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
       padding: var(--space-xs) var(--space-md);
       text-decoration: none;
 
-      /* White would not show on the light nav bar */
       &:hover {
-        background-color: var(--color-box-depth-2);
+        background-color: var(--color-highlight);
       }
 
       &[aria-current='page'] {

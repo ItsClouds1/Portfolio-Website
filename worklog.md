@@ -58,7 +58,7 @@
 
 - Added `src/styles/global.css` with a small reset, a system font stack, and variables for every color, spacing step, and font size. Later visual changes can then be made in one place.
 - Kept the colors to flat grays, since this version is about structure. The color palette comes later.
-- Shaded boxes by nesting depth instead of outlining them. The area behind the sections is nearly white. On top of it, the outer box is the darkest gray and each box inside it is a step lighter. Every margin and padding is then visible at a glance, which makes spacing easy to judge before the final design. Each depth has its own variable.
+- Shaded boxes by nesting depth instead of outlining them. The area behind the sections is a light gray. On top of it, the outer box is the darkest gray and each box inside it is a step lighter. Every margin and padding is then visible at a glance, which makes spacing easy to judge before the final design. Each depth has its own variable.
 - Used `clamp()` for font sizes and page spacing so they scale smoothly between screen sizes, which keeps the number of breakpoints at two.
 - Stored each breakpoint as a variable for reference only, because CSS variables do not work inside `@media` conditions.
 
@@ -74,7 +74,7 @@
 - Built the header as two full-width rows: the site name on top, and a shorter navigation row below it.
 - Made the full site title a link to the home page, which is where visitors expect it to lead.
 - Used a three-column grid for the navigation row. The equal side columns reserve space for scroll buttons, which will only be needed once there are more tabs.
-- Gave the navigation bar the same color as the content area through one shared variable, with a line between them. They read as one surface but stay clearly separated. Each tab is only as wide as its text plus padding, and turns gray on hover, so the highlight is what marks it as a button.
+- Gave the navigation bar the same color as the content area through one shared variable, with a line between them. They read as one surface but stay clearly separated. Each tab is only as wide as its text plus padding, and turns white on hover, so the highlight is what marks it as a button.
 - Kept the title row white, so it reads as separate from the navigation and content below it.
 - Marked the current tab with `aria-current="page"` and styled it from that attribute, so what is shown and what screen readers announce always match.
 
@@ -140,4 +140,4 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - **Footer gap:** the section and footer padding added up to a double gap, so the extra padding was removed. The footer was also tried directly below the content, but on short pages it ended up in the middle of the screen, so it went back to the bottom.
 - **Programming languages alignment:** the section was centered while the other two were on the left. It moved to the left so the titles and arrows line up.
 - **Counts:** each section title briefly showed how many items it held. The number added little and wrapped onto a second line on phones, so it was removed.
-- **Lighter background:** the navigation and content area changed from the darkest gray to nearly white, which makes the page feel less heavy and lets the boxes stand out. The tab highlight changed from white to gray so it stays visible.
+- **Lighter background:** the navigation and content area changed from the darkest gray to a light gray, which makes the page feel less heavy and lets the boxes stand out. A nearly white shade was tried first, but it was hard to tell apart from the white header and page edges.

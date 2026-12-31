@@ -7,7 +7,7 @@
   --color-line: #767676;
 
   /* Shared by the nav bar and the area behind all sections */
-  --color-content-area: #f8f8f8;
+  --color-content-area: #e9e9e9;
 
   /* Box shades by nesting depth: the outer box is darkest, each child is lighter */
   --color-box-depth-1: #dadada;

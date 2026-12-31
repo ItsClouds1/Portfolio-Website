@@ -16,8 +16,6 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
   </div>
 
   <nav aria-label="Main">
-    <!-- The side boxes are reserved for scroll buttons -->
-    <div class="side-box"></div>
     <ul class="tabs" role="list">
       {
         tabs.map(({ name, path }) => (
@@ -29,16 +27,10 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
         ))
       }
     </ul>
-    <div class="side-box"></div>
   </nav>
 </header>
 
 <style>
-  header {
-    padding-bottom: var(--space-xs);
-    background-color: var(--color-box-depth-1);
-  }
-
   .top-row {
     padding-block: var(--space-md);
   }
@@ -51,36 +43,22 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
   }
 
   nav {
-    /* Reserved width for each scroll button */
-    --width-nav-side: 2.5rem;
-
     display: grid;
-    grid-template-columns: var(--width-nav-side) minmax(0, 1fr) var(--width-nav-side);
-    gap: var(--space-2xs);
+    /* The equal side columns are reserved for scroll buttons */
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     max-width: var(--width-content-max);
     margin-inline: auto;
-    padding: var(--space-2xs);
-    background-color: var(--color-box-depth-2);
-  }
-
-  .side-box {
     background-color: var(--color-box-depth-3);
   }
 
   .tabs {
     display: flex;
-    gap: var(--space-2xs);
+    grid-column: 2;
     list-style: none;
-
-    li {
-      flex: 1;
-    }
 
     a {
       display: block;
-      padding: var(--space-xs);
-      background-color: var(--color-box-depth-3);
-      text-align: center;
+      padding: var(--space-xs) var(--space-md);
       text-decoration: none;
 
       &:hover {
@@ -95,14 +73,14 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
   }
 
   @media (min-width: 48rem) {
-    nav {
-      --width-nav-side: 4rem;
+    .tabs a {
+      padding-inline: var(--space-lg);
     }
   }
 
   @media (min-width: 64rem) {
-    nav {
-      --width-nav-side: 6rem;
+    .tabs a {
+      padding-inline: var(--space-xl);
     }
   }
 </style>

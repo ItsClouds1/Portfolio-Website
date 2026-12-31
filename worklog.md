@@ -72,7 +72,8 @@
 - Built the header as two full-width rows: the site name on top, and a shorter navigation row below it.
 - Made the full site title a link to the home page, which is where visitors expect it to lead.
 - Used a three-column grid for the navigation row. The equal side columns reserve space for scroll buttons, which will only be needed once there are more tabs.
-- Let the tabs fill the row up to the same 1440px limit as the page content, which gives them large click areas. Hovering over a tab turns it white.
+- Limited the navigation bar to the same 1440px width as the page content, in one flat shade. Each tab is only as wide as its text plus padding, and turns white on hover, so the highlight is what marks it as a button.
+- Kept the title row white so the site name stands out from the gray content below.
 - Marked the current tab with `aria-current="page"` and styled it from that attribute, so what is shown and what screen readers announce always match.
 
 ### Footer area

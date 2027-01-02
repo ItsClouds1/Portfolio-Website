@@ -210,3 +210,8 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 
 - Removed the editor launch file that came with the template, because it only repeated `npm run dev`.
 - Merged ignore rules that were already covered by broader ones, and added the local folder Netlify creates ahead of deployment.
+
+### Skill names
+
+- Matched several names to their official spelling: Pthreads, pytest, unittest, SQLite, and LsiModel.
+- Added the company name to Unifi and Bolt, since other well-known products share those names.

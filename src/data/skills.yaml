@@ -10,11 +10,11 @@
   title: Specializations & Libraries
   categories:
     - name: Parallel Computing
-      items: [Pthread, OpenMP, MPI, CUDA]
+      items: [Pthreads, OpenMP, MPI, CUDA]
     - name: Data Science
       items: [Pandas, NumPy, Matplotlib, SciPy, Scikit-learn, NetworkX, PyArrow]
     - name: Natural Language Processing
-      items: [NLTK, Gensim, spaCy, Contractions, TextBlob, LSIModel, LdaModel, CoherenceModel, TfidfModel, pyLDAvis]
+      items: [NLTK, Gensim, spaCy, Contractions, TextBlob, LsiModel, LdaModel, CoherenceModel, TfidfModel, pyLDAvis]
     - name: Machine Learning
       items: [TensorFlow, Keras, PyTorch, Transformers, GridSearchCV (Hyperparameter Tuning), StratifiedKFold, sklearn metrics]
     - name: Machine Learning Algorithms
@@ -24,11 +24,11 @@
     - name: Web Development
       items: [Flask, PHP, Node.js, Express.js, React, Django, jQuery, EJS, Astro]
     - name: Databases
-      items: [SQLite3, MongoDB, SQLAlchemy, MySQL, SQL Server]
+      items: [SQLite, MongoDB, SQLAlchemy, MySQL, SQL Server]
     - name: GUI Development
       items: [JavaFX]
     - name: Testing
-      items: [PyTest, UnitTest, JUnit]
+      items: [pytest, unittest, JUnit]
     - name: Debugging
       items: [GDB, Valgrind]
 
@@ -61,4 +61,4 @@
     - name: AI-Assisted Development
       items: [Claude, Claude Code, ChatGPT, Prompt Engineering]
     - name: AI Platforms & APIs
-      items: [Unifi, Bolt, Tavily]
+      items: [Unifi (AI Squared), Bolt (AI Squared), Tavily]

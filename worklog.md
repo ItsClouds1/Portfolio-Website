@@ -154,3 +154,11 @@ The layout was reviewed in the browser and adjusted in rounds. These are the cha
 - v0.2: publish the current site on Netlify by connecting the GitHub repository and deploying from `main`.
 - v0.3: build the projects page, with a project schema, a list, and search. Only projects that have their own page will get a link.
 - Later: the image and avatar section, the table of contents, a site icon, the real introduction text, and the final color palette.
+
+## v0.1.1 - Pre-deploy Review
+
+The whole project was reviewed before publishing it. Each fix below was made on its own.
+
+### Line endings
+
+- Added `.gitattributes` so every text file uses the same line endings on every device. They previously depended on each computer's Git settings, which can make unchanged files show up as changed.

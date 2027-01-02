@@ -180,3 +180,8 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 
 - Set the package version to match the version tags, which it had fallen behind.
 - Marked the package as private, so it cannot be published to npm by accident.
+
+### Type check
+
+- Added `npm run check`, which checks the types in every Astro and TypeScript file. The build does not do this, so type errors could go unnoticed.
+- Installed the two packages it needs as development dependencies, since the site itself does not use them.

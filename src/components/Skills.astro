@@ -5,9 +5,9 @@ import TagList from './TagList.astro';
 const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b.data.order);
 ---
 
-<section id="skills">
+<section id="skills" aria-labelledby="skills-heading">
   <div class="content-width">
-    <h2>Skills</h2>
+    <h2 id="skills-heading">Skills</h2>
 
     <div class="skill-sections">
       {

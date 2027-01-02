@@ -190,3 +190,8 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 
 - Updated Astro from 7.5.5 to 7.5.8 to pick up the latest patches.
 - Left the remaining `npm audit` warnings in place. They are in packages Astro depends on, and nothing from them is part of the built site. The suggested automatic fix would move the project back to Astro 5.
+
+### Section labels
+
+- Labeled the About Me and Skills sections from their own headings, so screen readers announce exactly what is shown on the page.
+- Changed the wrapper around About Me to a plain container. It was a section inside a section, announced under a slightly different name.

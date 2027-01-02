@@ -219,3 +219,15 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 ### README
 
 - Added the commands for checking, building, and previewing the site, which were missing.
+
+### Checks
+
+- The type check reports no errors, and the production build finishes without warnings.
+- Repeated the v0.1 layout checks on the built site at the same six widths, in Microsoft Edge. Nothing scrolls sideways, and the layout is unchanged apart from one extra line of tags where the longer skill names wrap.
+
+### Next Steps
+
+- v0.2: publish the site on Netlify. Before it goes live, replace the placeholder introduction and the starter icon, and add a page for addresses that do not exist.
+- v0.3: build the projects page, with a project schema, a list, and search.
+- Confirm the text size rule on a physical iPhone once the site is published.
+- Add a license later if the code should be open for reuse. There is none for now.

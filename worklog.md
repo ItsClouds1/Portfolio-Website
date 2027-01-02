@@ -201,3 +201,7 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 - Moved the padding shared by the page sections into one class, since the same rule was written in three files.
 - Removed the width limit and centering from the content wrapper. The page body already sets both, so they had no effect.
 - Gathered the body styles in `global.css`. They were split between two files, which made them harder to follow.
+
+### Text size on iPhones
+
+- Added the prefixed version of the text size rule, which Safari on iPhones needs. Without it, text can grow when the phone is turned sideways. This still needs to be confirmed on a physical phone.

@@ -20,6 +20,12 @@ Then open http://localhost:4321.
 
 The Astro dev toolbar is turned off in `astro.config.mjs`. To use it, set `devToolbar.enabled` to `true`.
 
+## Other commands
+
+- `npm run check` checks the types in every file.
+- `npm run build` builds the site into `dist/`.
+- `npm run preview` serves the built site at the same address. Stop the development server first.
+
 ## Branches
 
 - `main` holds reviewed versions only. Each version is tagged, for example `v0.0`.

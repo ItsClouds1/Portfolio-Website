@@ -215,3 +215,7 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 
 - Matched several names to their official spelling: Pthreads, pytest, unittest, SQLite, and LsiModel.
 - Added the company name to Unifi and Bolt, since other well-known products share those names.
+
+### README
+
+- Added the commands for checking, building, and previewing the site, which were missing.

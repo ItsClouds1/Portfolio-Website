@@ -170,3 +170,8 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 ### Projects link
 
 - Changed the navigation link from `/projects` to `/projects/`, which is the address of the built page. Hosts such as Netlify forward one to the other, so the old link cost an extra request on every click.
+
+### Component props
+
+- Declared the values that the tag list and the base layout accept, as the Astro documentation recommends. A page without a title is now reported as an error instead of showing "undefined" in the browser tab.
+- TypeScript stays limited to the content schema and component props.

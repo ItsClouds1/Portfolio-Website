@@ -162,3 +162,7 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 ### Line endings
 
 - Added `.gitattributes` so every text file uses the same line endings on every device. They previously depended on each computer's Git settings, which can make unchanged files show up as changed.
+
+### Copyright year
+
+- Changed the footer from a typed year to a range that ends in the year of the latest build. The typed one was already out of date. Setting it during the build keeps the page free of scripts.

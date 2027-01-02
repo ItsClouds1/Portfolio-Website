@@ -3,6 +3,9 @@ const links = [
   { name: 'GitHub', url: 'https://github.com/ItsClouds1' },
   { name: 'LinkedIn', url: 'https://www.linkedin.com/in/corey-ritch-ii/' },
 ];
+
+// Set at build time, so each new build updates it
+const currentYear = new Date().getFullYear();
 ---
 
 <footer>
@@ -19,7 +22,7 @@ const links = [
           ))
         }
       </ul>
-      <p>© 2026 CRII</p>
+      <p>© 2026-{currentYear} CRII</p>
     </div>
   </div>
 </footer>

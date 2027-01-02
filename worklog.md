@@ -175,3 +175,8 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 
 - Declared the values that the tag list and the base layout accept, as the Astro documentation recommends. A page without a title is now reported as an error instead of showing "undefined" in the browser tab.
 - TypeScript stays limited to the content schema and component props.
+
+### Package details
+
+- Set the package version to match the version tags, which it had fallen behind.
+- Marked the package as private, so it cannot be published to npm by accident.

@@ -205,3 +205,8 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 ### Text size on iPhones
 
 - Added the prefixed version of the text size rule, which Safari on iPhones needs. Without it, text can grow when the phone is turned sideways. This still needs to be confirmed on a physical phone.
+
+### Starter leftovers and ignore rules
+
+- Removed the editor launch file that came with the template, because it only repeated `npm run dev`.
+- Merged ignore rules that were already covered by broader ones, and added the local folder Netlify creates ahead of deployment.

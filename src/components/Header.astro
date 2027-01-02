@@ -1,11 +1,11 @@
 ---
 const tabs = [
   { name: 'Home', path: '/' },
-  { name: 'Projects', path: '/projects' },
+  { name: 'Projects', path: '/projects/' },
 ];
 
-// Built pages end in a slash, so remove it before comparing
-const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+// The local site also answers without the ending slash, so add it before comparing
+const currentPath = Astro.url.pathname.replace(/\/?$/, '/');
 ---
 
 <header>

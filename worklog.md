@@ -166,3 +166,7 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 ### Copyright year
 
 - Changed the footer from a typed year to a range that ends in the year of the latest build. The typed one was already out of date. Setting it during the build keeps the page free of scripts.
+
+### Projects link
+
+- Changed the navigation link from `/projects` to `/projects/`, which is the address of the built page. Hosts such as Netlify forward one to the other, so the old link cost an extra request on every click.

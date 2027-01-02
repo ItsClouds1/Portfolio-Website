@@ -185,3 +185,8 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 
 - Added `npm run check`, which checks the types in every Astro and TypeScript file. The build does not do this, so type errors could go unnoticed.
 - Installed the two packages it needs as development dependencies, since the site itself does not use them.
+
+### Astro update
+
+- Updated Astro from 7.5.5 to 7.5.8 to pick up the latest patches.
+- Left the remaining `npm audit` warnings in place. They are in packages Astro depends on, and nothing from them is part of the built site. The suggested automatic fix would move the project back to Astro 5.

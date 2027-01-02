@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout title="Projects" description="Projects in this portfolio.">
-  <section>
+  <section class="page-section">
     <div class="content-width">
       <h1>Projects</h1>
       <p>Projects will be listed here soon.</p>
@@ -12,10 +12,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 </BaseLayout>
 
 <style>
-  section {
-    padding-block: var(--space-md);
-  }
-
   .content-width {
     display: grid;
     gap: var(--space-md);

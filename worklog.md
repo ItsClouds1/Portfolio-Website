@@ -195,3 +195,9 @@ The whole project was reviewed before publishing it. Each fix below was made on 
 
 - Labeled the About Me and Skills sections from their own headings, so screen readers announce exactly what is shown on the page.
 - Changed the wrapper around About Me to a plain container. It was a section inside a section, announced under a slightly different name.
+
+### CSS cleanup
+
+- Moved the padding shared by the page sections into one class, since the same rule was written in three files.
+- Removed the width limit and centering from the content wrapper. The page body already sets both, so they had no effect.
+- Gathered the body styles in `global.css`. They were split between two files, which made them harder to follow.

@@ -57,7 +57,13 @@ html {
   text-size-adjust: 100%;
 }
 
+/* Wider screens show the white page background on both sides */
 body {
+  display: flex;
+  flex-direction: column;
+  max-width: var(--width-content-max);
+  min-height: 100dvh;
+  margin-inline: auto;
   background-color: var(--color-content-area);
   color: var(--color-text);
   font-family: var(--font-family-base);
@@ -95,11 +101,14 @@ a {
 
 /* Utilities */
 
-/* Fluid content width with side padding */
+/* Space above and below each page section */
+.page-section {
+  padding-block: var(--space-md);
+}
+
+/* Full width with side padding. The body sets the maximum width */
 .content-width {
   width: 100%;
-  max-width: var(--width-content-max);
-  margin-inline: auto;
   padding-inline: var(--space-page-side);
 }
 

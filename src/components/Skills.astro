@@ -5,7 +5,7 @@ import TagList from './TagList.astro';
 const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b.data.order);
 ---
 
-<section id="skills" aria-labelledby="skills-heading">
+<section id="skills" class="page-section" aria-labelledby="skills-heading">
   <div class="content-width">
     <h2 id="skills-heading">Skills</h2>
 
@@ -44,8 +44,6 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
 
 <style>
   #skills {
-    padding-block: var(--space-md);
-
     --width-skill-column: 18rem;
     --space-skill-gap: var(--space-xs);
   }
@@ -103,7 +101,6 @@ const sections = (await getCollection('skills')).sort((a, b) => a.data.order - b
   .skill-content {
     padding: var(--space-2xs) var(--space-md) var(--space-md);
   }
-
 
   /* As many columns as fit, one on phones. Categories read down each column */
   .categories {
